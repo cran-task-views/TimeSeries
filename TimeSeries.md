@@ -360,7 +360,6 @@ Hence, it is particularly well-suited for annual, monthly, quarterly data, etc.
 
 - *Neural network autoregression* : Neural network forecasting based on lagged inputs is provided by `r pkg("GMDH")` and `r pkg("nnfor")`.
   Neural networks with fractional differencing are implemented in `r pkg("narfima")`.
-  `r pkg("NlinTS")` includes neural network VAR, and a nonlinear version of the Granger causality test based on feedforward neural networks.
   `r pkg("TSLSTM")` provides forecasts using a Long Short Term Memory (LSTM) model, while an enhanced version is implemented in `r pkg("TSLSTMplus")`.
   `r pkg("TSANN")` automatically identifies an artificial neural network based on forecasting accuracy.
   Forecasts based on echo state networks can be obtained using `r pkg("echos")`.
