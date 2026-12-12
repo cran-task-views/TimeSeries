@@ -323,6 +323,7 @@ Hence, it is particularly well-suited for annual, monthly, quarterly data, etc.
   Distributed lag models based on Bayesian additive regression trees are implemented in `r pkg("dlmtree")`.
   `r pkg("sym.arma")` will fit ARMA models with regressors where the observations follow a conditional symmetric distribution.
   Tools for additive partial linear models with AR symmetric errors are provided in `r pkg("aplms")`.
+- *Bridge equations* for nowcasting low-frequency series such as quarterly GDP from monthly indicators, with ragged-edge alignment and pseudo-real-time evaluation, are provided by `r pkg("nowcast")`.
 - *Time-varying parameter* models can be fitted using the `r pkg("tpr")` package.
 - `r pkg("greybox")` provides several tools for modelling and forecasting with dynamic regression models.
 
@@ -604,11 +605,12 @@ Hence, it is particularly well-suited for annual, monthly, quarterly data, etc.
 
 - *National time series data* : `r pkg("readabs")` downloads, imports and tidies time series data from the [*Australian* Bureau of Statistics](https://www.abs.gov.au).
   `r pkg("bbk")` is a client for the APIs of many central banks, including the *German* Deutsche Bundesbank and the European Central Bank.
-  `r pkg("bundesbank")` also allows access to the time series databases of the Deutsche Bundesbank, while data from the *European* Central Bank can also be accessed via `r pkg("ecb")`.
+  `r pkg("bundesbank")` also allows access to the time series databases of the Deutsche Bundesbank, while data from the *European* Central Bank can also be accessed via `r pkg("ecb")` and `r pkg("readecb")`.
+  For the *United Kingdom*, `r pkg("ons")` downloads time series from the Office for National Statistics and `r pkg("boe")` from the Bank of England's statistical database.
   Data from *Switzerland* via [dataseries.org](https://dataseries.org) can be downloaded and imported using `r pkg("dataseries")`.
   Macroeconomic time series for *Africa* can be obtained via `r pkg("africamonitor")`.
   `r pkg("ugatsdb")` provides an API to access time series data for *Uganda*, while `r pkg("samadb")` does the same for *South Africa*.
-  For the *United States*, economic time series and other data from FRED (the Federal Reserve Economic Data) can be retrieved using `r pkg("fredr")`.
+  For the *United States*, economic time series and other data from FRED (the Federal Reserve Economic Data) can be retrieved using `r pkg("fredr")` or `r pkg("fred")`, which also returns real-time vintages from ALFRED.
   Time series data from the Bureau of Labor Statistics can be downloaded using `r pkg("BLSloadR")`.
 - *Time series databases* : `r pkg("rdbnomics")` provides access to hundreds of millions of time series from [DBnomics](https://db.nomics.world).
   `r pkg("ifo")` is a client for downloading time series data from the Ifo Institute.
