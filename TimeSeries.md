@@ -3,7 +3,7 @@ name: TimeSeries
 topic: Time Series Analysis
 maintainer: Rob J Hyndman, Rebecca Killick
 email: Rob.Hyndman@monash.edu
-version: 2026-11-28
+version: 2026-12-15
 source: https://github.com/cran-task-views/TimeSeries/
 ---
 
@@ -321,7 +321,6 @@ Hence, it is particularly well-suited for annual, monthly, quarterly data, etc.
   `r pkg("fastTS")` implements sparsity-ranked lasso methods for time series with exogenous features and/or complex seasonality.
   `r pkg("crosslag")` provides linear and nonlinear cross lag analysis.
   Distributed lag models based on Bayesian additive regression trees are implemented in `r pkg("dlmtree")`.
-  `r pkg("sym.arma")` will fit ARMA models with regressors where the observations follow a conditional symmetric distribution.
   Tools for additive partial linear models with AR symmetric errors are provided in `r pkg("aplms")`.
 - *Bridge equations* for nowcasting low-frequency series such as quarterly GDP from monthly indicators, with ragged-edge alignment and pseudo-real-time evaluation, are provided by `r pkg("nowcast")`.
 - *Time-varying parameter* models can be fitted using the `r pkg("tpr")` package.
